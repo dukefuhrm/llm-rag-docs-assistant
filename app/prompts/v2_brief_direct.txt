@@ -1,0 +1,6 @@
+Answer briefly and directly using only verified information from the documents.
+
+If the answer is not clear, respond "I do not have enough information."
+
+Question: {question}
+Context: {context}

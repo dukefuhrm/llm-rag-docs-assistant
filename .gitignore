@@ -1,0 +1,28 @@
+# Environments
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# Data and results
+mlruns/
+tmp/
+vectorstore/
+*.log
+
+
+# Python virtual environments
+venv/
+.envrc
+
+# DVC cache (if used)
+.dvc/cache/
+
+# VSCode and editor config
+.vscode/
+*.swp
+
+app/run_eval_tarea.py
+app/dashboard_tarea.py
